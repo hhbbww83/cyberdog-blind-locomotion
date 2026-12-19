@@ -1,0 +1,5 @@
+numpy==1.23.5
+mujoco==3.2.3
+onnxruntime==1.19.2
+PyYAML==6.0.2
+glfw>=2.6,<3

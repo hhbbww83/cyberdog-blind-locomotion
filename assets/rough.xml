@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="cyberdog rough terrain level 4">
+  <include file="cyberdog.xml" />
+  <statistic center="4 0 0.5" extent="10" />
+  <visual>
+    <headlight diffuse="0.6 0.6 0.6" ambient="0.1 0.1 0.1" specular="0.9 0.9 0.9" />
+    <rgba haze="0.15 0.25 0.35 1" />
+    <global azimuth="-140" elevation="-20" />
+  </visual>
+  <asset>
+    <texture type="skybox" builtin="flat" rgb1="0 0 0" rgb2="0 0 0" width="512" height="3072" />
+    <texture type="2d" name="groundplane" builtin="checker" mark="edge" rgb1="0.2 0.3 0.4" rgb2="0.1 0.2 0.3" markrgb="0.8 0.8 0.8" width="300" height="300" />
+    <material name="groundplane" texture="groundplane" texuniform="true" texrepeat="5 5" reflectance="0.2" />
+    <hfield name="legged_rough_level_4" size="2 1.5 0.1 0.1" file="terrain/height_field_level_4.png" />
+  </asset>
+  <worldbody>
+    <light pos="1 0 3.5" dir="0 0 -1" directional="true" />
+    <geom name="floor" type="plane" size="0 0 0.05" material="groundplane" contype="1" conaffinity="63" friction="0.8 0.2 0.1" solref="0.001 2" condim="4" />
+    <geom name="level_4_stair_up_1" type="box" pos="2.155 0 0.1" size="0.155 0.75 0.1" rgba="0.72 0.42 0.18 1" contype="1" conaffinity="63" condim="4" friction="0.8 0.2 0.1" solref="0.001 2" />
+    <geom name="level_4_stair_up_2" type="box" pos="2.465 0 0.2" size="0.155 0.75 0.2" rgba="0.72 0.42 0.18 1" contype="1" conaffinity="63" condim="4" friction="0.8 0.2 0.1" solref="0.001 2" />
+    <geom name="level_4_stair_up_3" type="box" pos="2.775 0 0.3" size="0.155 0.75 0.3" rgba="0.72 0.42 0.18 1" contype="1" conaffinity="63" condim="4" friction="0.8 0.2 0.1" solref="0.001 2" />
+    <geom name="level_4_stair_up_4" type="box" pos="3.085 0 0.4" size="0.155 0.75 0.4" rgba="0.72 0.42 0.18 1" contype="1" conaffinity="63" condim="4" friction="0.8 0.2 0.1" solref="0.001 2" />
+    <geom name="level_4_stair_up_5" type="box" pos="3.395 0 0.5" size="0.155 0.75 0.5" rgba="0.72 0.42 0.18 1" contype="1" conaffinity="63" condim="4" friction="0.8 0.2 0.1" solref="0.001 2" />
+    <geom name="level_4_stair_up_6" type="box" pos="3.705 0 0.6" size="0.155 0.75 0.6" rgba="0.72 0.42 0.18 1" contype="1" conaffinity="63" condim="4" friction="0.8 0.2 0.1" solref="0.001 2" />
+    <geom name="level_4_stair_platform" type="box" pos="4.61 0 0.6" size="0.75 0.75 0.6" rgba="0.80 0.52 0.22 1" contype="1" conaffinity="63" condim="4" friction="0.8 0.2 0.1" solref="0.001 2" />
+    <geom name="level_4_stair_down_1" type="box" pos="5.515 0 0.5" size="0.155 0.75 0.5" rgba="0.72 0.42 0.18 1" contype="1" conaffinity="63" condim="4" friction="0.8 0.2 0.1" solref="0.001 2" />
+    <geom name="level_4_stair_down_2" type="box" pos="5.825 0 0.4" size="0.155 0.75 0.4" rgba="0.72 0.42 0.18 1" contype="1" conaffinity="63" condim="4" friction="0.8 0.2 0.1" solref="0.001 2" />
+    <geom name="level_4_stair_down_3" type="box" pos="6.135 0 0.3" size="0.155 0.75 0.3" rgba="0.72 0.42 0.18 1" contype="1" conaffinity="63" condim="4" friction="0.8 0.2 0.1" solref="0.001 2" />
+    <geom name="level_4_stair_down_4" type="box" pos="6.445 0 0.2" size="0.155 0.75 0.2" rgba="0.72 0.42 0.18 1" contype="1" conaffinity="63" condim="4" friction="0.8 0.2 0.1" solref="0.001 2" />
+    <geom name="level_4_stair_down_5" type="box" pos="6.755 0 0.1" size="0.155 0.75 0.1" rgba="0.72 0.42 0.18 1" contype="1" conaffinity="63" condim="4" friction="0.8 0.2 0.1" solref="0.001 2" />
+    <geom name="level_4_slope_up" type="box" pos="3.51693597 -3 0.492955629" size="1.59423963 0.75 0.05" rgba="0.24 0.58 0.28 1" contype="1" conaffinity="63" condim="4" friction="0.8 0.2 0.1" solref="0.001 2" quat="0.985111012 0 -0.171919441 0" />
+    <geom name="level_4_slope_platform" type="box" pos="5.75 -3 0.54" size="0.75 0.75 0.54" rgba="0.30 0.66 0.34 1" contype="1" conaffinity="63" condim="4" friction="0.8 0.2 0.1" solref="0.001 2" />
+    <geom name="level_4_slope_down" type="box" pos="7.98306403 -3 0.492955629" size="1.59423963 0.75 0.05" rgba="0.24 0.58 0.28 1" contype="1" conaffinity="63" condim="4" friction="0.8 0.2 0.1" solref="0.001 2" quat="0.985111012 0 0.171919441 0" />
+    <geom name="level_4_rough" type="hfield" hfield="legged_rough_level_4" pos="4 3 0" rgba="0.46 0.34 0.22 1" contype="1" conaffinity="63" condim="4" friction="0.8 0.2 0.1" solref="0.001 2" />
+  </worldbody>
+</mujoco>

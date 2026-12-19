@@ -1,0 +1,6 @@
+# Install Isaac Gym Preview 4 and a compatible CUDA build of PyTorch separately.
+numpy==1.23.5
+scipy==1.10.1
+tensorboard==2.14.0
+onnx==1.17.0
+onnxruntime==1.19.2
